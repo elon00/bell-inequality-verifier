@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bell_inequality_verifier_reentrancy_blocked
+#print axioms bell_inequality_verifier_underpaid_rejected
+#print axioms bell_inequality_verifier_zero_owner_rejected
+#print axioms bell_inequality_verifier_mint_preserves_cap
+#print axioms bell_inequality_verifier_mint_conserves_supply_diff
+end LeanVerify
